@@ -1,0 +1,12 @@
+{
+  "robo": { "raio_roda_m": 0.033, "distancia_rodas_m": 0.14, "rpm_max": 200 },
+  "sala_m": [4.0, 3.0],
+  "pose_inicial": { "x": 0.5, "y": 0.5, "rumo_graus": 0 },
+  "comandos": [
+    { "duracao_s": 3.0, "pwm_esq": 60, "pwm_dir": 60 },
+    { "duracao_s": 0.32, "pwm_esq": -50, "pwm_dir": 50 },
+    { "duracao_s": 2.0, "pwm_esq": 60, "pwm_dir": 60 },
+    { "duracao_s": 1.5, "pwm_esq": 55, "pwm_dir": 65 },
+    { "duracao_s": 1.0, "pwm_esq": 0, "pwm_dir": 0 }
+  ]
+}
